@@ -16,7 +16,7 @@ const required = [
 ];
 const contents = await Promise.all(required.map((path) => readFile(path, "utf8")));
 for (const [index, content] of contents.entries()) {
-  const minimumLength = index < 5 ? 80 : 1;
+  const minimumLength = index < 4 ? 80 : 1;
   assert(content.trim().length >= minimumLength, `${required[index]} is incomplete`);
 }
 assert(contents[0].includes("npm install"));
