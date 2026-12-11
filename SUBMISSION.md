@@ -2,11 +2,13 @@
 
 ## Status
 
-**Live on Heroku with managed PostgreSQL; automated API, restart-persistence, and browser QA suites passed.** Only the 3–5 minute Loom walkthrough recording remains pending.
+**Complete and live on Heroku with managed PostgreSQL; automated API, restart-persistence, and browser QA suites passed, and walkthrough video is published.**
 
-## Live URL
+## Live URL & Links
 
-- **App:** https://ajaia-docs-assessment-2b4a9bf9ab07.herokuapp.com/
+- **Live App:** https://ajaia-docs-assessment-2b4a9bf9ab07.herokuapp.com/
+- **Walkthrough Video (Loom):** https://www.loom.com/share/e6958979eb8e4ef8b053a6db4b375784
+- **Source Repository:** https://github.com/azterizm/ajaia-docs
 - **Demo accounts:** `maya@ajaia.demo`, `alex@ajaia.demo`, `sam@ajaia.demo` (password: `demo1234`, or one-click switching).
 
 ## Run and inspect
@@ -18,11 +20,11 @@
 
 ## Deliverables
 
-- Source code: this repository, excluding `node_modules`, environment secrets, and local database files.
+- Source code: https://github.com/azterizm/ajaia-docs (excluding `node_modules`, environment secrets, and local database files).
 - Setup and credentials: [README.md](README.md).
 - Architecture and scope decisions: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 - AI-native workflow: [docs/AI_WORKFLOW.md](docs/AI_WORKFLOW.md).
-- Walkthrough video: [WALKTHROUGH_VIDEO.txt](WALKTHROUGH_VIDEO.txt) — **pending recording**.
+- Walkthrough video: [WALKTHROUGH_VIDEO.txt](WALKTHROUGH_VIDEO.txt) — https://www.loom.com/share/e6958979eb8e4ef8b053a6db4b375784.
 - Live deployment: https://ajaia-docs-assessment-2b4a9bf9ab07.herokuapp.com/ (Heroku Basic dyno + `heroku-postgresql:essential-0`, restart persistence verified).
 - Screenshots: `docs/screenshots/` — workspace, editor, sharing, viewer mode, and import flow captured against the deployed HTTPS app.
 
@@ -32,4 +34,4 @@ Rich-text editing and formatting; inline rename; reliable autosave and manual sa
 
 ## Deliberately next
 
-Yjs real-time collaboration, comments/version snapshots, and export. Record and link the 3–5 minute Loom walkthrough in `WALKTHROUGH_VIDEO.txt`.
+Yjs real-time collaboration, immutable document version snapshots, comments/suggestions, and Markdown/PDF export.

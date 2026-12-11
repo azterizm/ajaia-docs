@@ -69,6 +69,8 @@ Unset `DATABASE_URL` to return to PGlite. Set `PGLITE_DATA_DIR` to override the 
 ## Live deployment
 
 - **Production URL:** https://ajaia-docs-assessment-2b4a9bf9ab07.herokuapp.com/
+- **Walkthrough Video:** https://www.loom.com/share/e6958979eb8e4ef8b053a6db4b375784
+- **Repository:** https://github.com/azterizm/ajaia-docs
 - **Stack:** Heroku Basic web dyno (`ajaia-docs-assessment`) + managed Heroku Postgres (`heroku-postgresql:essential-0`).
 - **Demo login:** Sign in as Maya, Alex, or Sam with password `demo1234`, or use one-click switching.
 

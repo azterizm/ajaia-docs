@@ -24,5 +24,5 @@ Scope: Deploy the accepted application to Heroku with managed PostgreSQL, verify
   EXPECT: deliverables verification passed
   EVIDENCE: deliverables verification passed (exit=0)
 
-- [ ] G5: An unlisted 3–5 minute walkthrough video is published and linked in WALKTHROUGH_VIDEO.txt
-  EVIDENCE: pending
+- [x] G5: An unlisted 3–5 minute walkthrough video is published and linked in WALKTHROUGH_VIDEO.txt
+  EVIDENCE: https://www.loom.com/share/e6958979eb8e4ef8b053a6db4b375784
