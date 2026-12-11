@@ -1,0 +1,28 @@
+# Gates: Ajaia Docs Heroku release
+
+OWNS: **
+
+Scope: Deploy the accepted application to Heroku with managed PostgreSQL, verify the production workflow and restart persistence, and finish the public submission bundle.
+
+- [ ] G1: The Heroku application serves the production SPA and API with managed PostgreSQL and a production session secret
+  CHECK: node scripts/verify-live-api.mjs
+  EXPECT: live API verification passed
+  EVIDENCE: pending
+
+- [ ] G2: Production documents and sharing grants survive an explicit Heroku restart
+  CHECK: node scripts/verify-live-persistence.mjs
+  EXPECT: live persistence verification passed
+  EVIDENCE: pending
+
+- [ ] G3: The complete browser acceptance suite passes against the deployed HTTPS application
+  CHECK: npm run qa:browser:live
+  EXPECT: browser verification passed
+  EVIDENCE: pending
+
+- [ ] G4: The submission bundle identifies the real deployment and includes production screenshots without fabricated video or repository links
+  CHECK: node scripts/verify-deliverables.mjs --live
+  EXPECT: deliverables verification passed
+  EVIDENCE: pending
+
+- [ ] G5: An unlisted 3–5 minute walkthrough video is published and linked in WALKTHROUGH_VIDEO.txt
+  EVIDENCE: pending

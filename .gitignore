@@ -1,0 +1,13 @@
+node_modules/
+dist/
+client/dist/
+data/
+.env
+.env.*
+!.env.example
+.DS_Store
+coverage/
+.projectmem/
+.unlazy/
+.unlazy-hook-state.json
+.codegraph/
