@@ -14,6 +14,7 @@
     "start": "node dist/server/index.js",
     "test": "vitest run",
     "qa:browser": "node scripts/browser-qa.mjs",
+    "qa:browser:live": "QA_URL=https://ajaia-docs-assessment-2b4a9bf9ab07.herokuapp.com node scripts/browser-qa.mjs",
     "typecheck": "tsc --noEmit",
     "lint": "biome check client/src server/src scripts",
     "format": "biome format --write client/src server/src scripts",

@@ -53,7 +53,7 @@ page.on("response", (response) => {
 page.on("console", (message) => {
   if (
     message.type() === "error" &&
-    !/\b(401|403) \((Unauthorized|Forbidden)\)/.test(message.text())
+    !/\b(401|403) \((Unauthorized|Forbidden)?\)/.test(message.text())
   ) {
     consoleErrors.push(message.text());
   }
@@ -96,7 +96,15 @@ async function openDocument(title) {
 
 async function switchAccount(name) {
   await page.click(".account-button");
-  await clickText(".account-menu > button", name);
+  await Promise.all([
+    page.waitForResponse(
+      (response) =>
+        response.url().includes("/api/documents?q=") &&
+        response.request().method() === "GET" &&
+        response.status() === 200,
+    ),
+    clickText(".account-menu > button", name),
+  ]);
   await waitText(`Good to see you, ${name.split(" ")[0]}.`);
 }
 
@@ -121,9 +129,17 @@ try {
   // Login and seeded workspace.
   await page.goto(baseUrl, { waitUntil: "networkidle0" });
   await waitText("Step into your workspace");
-  await clickText(".demo-user", "Maya Chen");
+  await Promise.all([
+    page.waitForResponse(
+      (response) =>
+        response.url().includes("/api/documents?q=") &&
+        response.request().method() === "GET" &&
+        response.status() === 200,
+    ),
+    clickText(".demo-user", "Maya Chen"),
+  ]);
   await waitText("Good to see you, Maya.");
-  assert(await page.$(".document-card"));
+  await page.waitForSelector(".document-card", { visible: true });
   await page.screenshot({ path: path.join(screenshots, "01-workspace.png"), fullPage: true });
 
   // Create, format, rename, and persist a rich-text document.

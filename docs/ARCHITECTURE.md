@@ -38,6 +38,6 @@ Depth went to editing, import, sharing, persistence, and testable access control
 3. Add focused browser E2E coverage and broader accessibility testing.
 4. Add PDF export only after the core collaboration and recovery behavior remains stable.
 
-## Deployment handoff
+## Live deployment
 
-Deployment is intentionally paused for local user acceptance. After approval, create the Heroku app and `heroku-postgresql:essential-0`, set `SESSION_SECRET` and `NODE_ENV=production`, deploy the main branch, scale a Basic web dyno, and verify persistence across `heroku restart`.
+Deployed to Heroku (`ajaia-docs-assessment`) at https://ajaia-docs-assessment-2b4a9bf9ab07.herokuapp.com/ on a Basic web dyno (`web=1:basic`) backed by `heroku-postgresql:essential-0`, `NODE_ENV=production`, and a dedicated `SESSION_SECRET`. Document writes and sharing grants were verified across an explicit `heroku restart`.

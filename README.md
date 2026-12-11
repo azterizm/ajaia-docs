@@ -66,9 +66,11 @@ npm run dev
 
 Unset `DATABASE_URL` to return to PGlite. Set `PGLITE_DATA_DIR` to override the embedded storage location. Copy `.env.example` values into your environment as needed; no `.env` file is loaded implicitly.
 
-## Deployment status
+## Live deployment
 
-Heroku deployment is **pending user approval after local acceptance**. The repository includes the production `Procfile`, single-origin server, Heroku Postgres pool/TLS settings, and Node 22 engine declaration. No live URL is claimed yet.
+- **Production URL:** https://ajaia-docs-assessment-2b4a9bf9ab07.herokuapp.com/
+- **Stack:** Heroku Basic web dyno (`ajaia-docs-assessment`) + managed Heroku Postgres (`heroku-postgresql:essential-0`).
+- **Demo login:** Sign in as Maya, Alex, or Sam with password `demo1234`, or use one-click switching.
 
 ## Reviewer documents
 
